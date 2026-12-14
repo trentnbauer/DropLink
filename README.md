@@ -12,6 +12,13 @@ and a small TURN relay carries the (encrypted) traffic for networks that cannot 
 - Held items live in the sender's open tab. If a sender closes the page, what only they had is gone.
 - Light and dark themes follow the device until someone taps the sun/moon button; that choice is remembered.
 
+## Screenshots
+
+![Start screen](docs/screenshots/start.webp)
+
+| ![A room, seen by the host](docs/screenshots/room-host.webp) | ![Letting someone in](docs/screenshots/knock.webp) | ![The same room, seen by a guest](docs/screenshots/room-guest.webp) |
+|---|---|---|
+
 ## Run it
 You do not build anything locally: GitHub builds the image and publishes it to `ghcr.io/trentnbauer/droplink` (see Versions below).
 ```
